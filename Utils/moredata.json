@@ -1,0 +1,28 @@
+[
+     {
+          "firstname": "Tester",
+          "lastname": "QA",
+          "address": "India",
+          "city": "Hyderabad",
+          "state": "TG",
+          "zipCode": "12345678",
+          "phoneNumber": "1234567890",
+          "ssn": "1234567890",
+          "username": "Testers",
+          "password": "Testers",
+          "confirmPassword": "Testers"
+     },
+     {
+          "firstname": "Tester2",
+          "lastname": "QA2",
+          "address": "Ind",
+          "city": "Hyd",
+          "state": "TG",
+          "zipCode": "123456781",
+          "phoneNumber": "12345678901",
+          "ssn": "12345678901",
+          "username": "Testers2",
+          "password": "Testers2",
+          "confirmPassword": "Testers2"
+     }
+]

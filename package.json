@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  },
+"scripts":{
+"sanity": "npx playwright test --grep @sanity --project=chrome",
+"regression": "npx playwright test --grep @regression --project=chrome"
+},
+  "dependencies": {
+    "typescript": "^6.2.4"
+  }
+}
